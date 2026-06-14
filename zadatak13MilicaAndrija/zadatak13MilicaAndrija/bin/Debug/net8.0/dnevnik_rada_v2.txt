@@ -1,0 +1,12 @@
+[18:15:57.026] Server je uspesno pokrenut.
+[18:22:26.084] [Radnik 0] Uspesno obradio zahtev.
+[18:22:26.818] [Radnik 1] Uspesno obradio zahtev.
+[18:22:57.511] [Radnik 2] Uspesno obradio zahtev.
+[18:23:03.092] [Radnik 3] Uspesno obradio zahtev.
+[18:24:39.356] [Radnik 4] Uspesno obradio zahtev.
+[18:25:24.897] Server je uspesno pokrenut.
+[18:25:31.380] [Radnik 0] Uspesno obradio zahtev.
+[18:25:35.970] [Radnik 1] Uspesno obradio zahtev.
+[18:32:44.180] Server je uspesno pokrenut.
+[18:32:47.850] [Radnik 0] Uspesno obradio zahtev.
+[18:32:51.304] [Radnik 1] Uspesno obradio zahtev.
